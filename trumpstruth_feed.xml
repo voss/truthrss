@@ -3,8 +3,29 @@
   <channel>
     <title>Trump's Truth RSS Feed</title>
     <link>https://trumpstruth.org</link>
-    <description>Truth Social Archive - Latest 51 Posts</description>
-    <lastBuildDate>Wed, 30 Dec 2026 00:54:08 -0000</lastBuildDate>
+    <description>Truth Social Archive - Latest 52 Posts</description>
+    <lastBuildDate>Wed, 30 Dec 2026 07:30:30 -0000</lastBuildDate>
+    <item>
+      <description>[Image Post]</description>
+      <title>[Image Post]</title>
+      <link>https://www.trumpstruth.org/statuses/44124</link>
+      <guid>https://www.trumpstruth.org/statuses/44124</guid>
+      <pubDate>Tue, 29 Dec 2026 23:19:00 +0000</pubDate>
+    </item>
+    <item>
+      <description/>
+      <title>Untitled Post</title>
+      <link>https://truthsocial.com/@realDonaldTrump/117873332616341920</link>
+      <guid>https://truthsocial.com/@realDonaldTrump/117873332616341920</guid>
+      <pubDate>Tue, 29 Dec 2026 23:18:00 +0000</pubDate>
+    </item>
+    <item>
+      <description/>
+      <title>Untitled Post</title>
+      <link>https://www.trumpstruth.org/statuses/44125</link>
+      <guid>https://www.trumpstruth.org/statuses/44125</guid>
+      <pubDate>Tue, 29 Dec 2026 23:18:00 +0000</pubDate>
+    </item>
     <item>
       <description>[Image Post]</description>
       <title>[Image Post]</title>
@@ -347,20 +368,6 @@
       <link>https://www.trumpstruth.org/statuses/44076</link>
       <guid>https://www.trumpstruth.org/statuses/44076</guid>
       <pubDate>Thu, 24 Dec 2026 19:07:00 +0000</pubDate>
-    </item>
-    <item>
-      <description/>
-      <title>Untitled Post</title>
-      <link>https://www.trumpstruth.org/statuses/44075</link>
-      <guid>https://www.trumpstruth.org/statuses/44075</guid>
-      <pubDate>Thu, 24 Dec 2026 07:04:00 +0000</pubDate>
-    </item>
-    <item>
-      <description>[Image Post]</description>
-      <title>[Image Post]</title>
-      <link>https://www.trumpstruth.org/statuses/44074</link>
-      <guid>https://www.trumpstruth.org/statuses/44074</guid>
-      <pubDate>Wed, 23 Dec 2026 20:19:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
