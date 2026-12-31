@@ -4,7 +4,14 @@
     <title>Trump's Truth RSS Feed</title>
     <link>https://trumpstruth.org</link>
     <description>Truth Social Archive - Latest 52 Posts</description>
-    <lastBuildDate>Thu, 31 Dec 2026 09:40:43 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:38:24 -0000</lastBuildDate>
+    <item>
+      <description>[Image Post]</description>
+      <title>[Image Post]</title>
+      <link>https://www.trumpstruth.org/statuses/44131</link>
+      <guid>https://www.trumpstruth.org/statuses/44131</guid>
+      <pubDate>Thu, 31 Dec 2026 09:05:00 +0000</pubDate>
+    </item>
     <item>
       <description>https://www. facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr</description>
       <title>https://www. facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr</title>
@@ -361,13 +368,6 @@
       <link>https://www.trumpstruth.org/statuses/44081</link>
       <guid>https://www.trumpstruth.org/statuses/44081</guid>
       <pubDate>Fri, 25 Dec 2026 12:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <description>[Image Post]</description>
-      <title>[Image Post]</title>
-      <link>https://www.trumpstruth.org/statuses/44080</link>
-      <guid>https://www.trumpstruth.org/statuses/44080</guid>
-      <pubDate>Fri, 25 Dec 2026 12:08:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
